@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-11T23:06:00Z",
+  "_captured_run_id": "r_019eb8f060957ef29fc5aad3bcb94e23",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT BMPBMI defined",
+    "NOTE: PROC SQL",
+    "NOTE: Table WORK.FASTFOODGENDER created"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

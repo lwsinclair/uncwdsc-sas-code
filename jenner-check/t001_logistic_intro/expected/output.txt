@@ -1,0 +1,89 @@
+                           The GLM Procedure                            
+                       Dependent Variable: female                       
+
+Source               DF  Sum of Squares  Mean Square   F Value    Pr > F
+-------------  --------  --------------  -----------  --------  --------
+weight                1         9.34082      9.34082    545.03    <.0001
+height                1         0.93963      0.93963     54.83    <.0001
+weight:height         1         0.45120      0.45120     26.33    <.0001
+Error                46         0.78835      0.01714                    
+
+Root MSE           0.13091    R-Square            0.9316
+Adj R-Sq            0.9271
+
+                                                   The FREQ Procedure
+
+Table of Sex by predict
+
+Sex    |    Female |      Male |      Total
+-------+-----------+-----------+-----------
+Female |        18 |         0 |         18
+-------+-----------+-----------+-----------
+Male   |         0 |        32 |         32
+-------+-----------+-----------+-----------
+Total  |        18 |        32 |         50
+
+                                     
+---------------------------  --------
+Number of Observations Read        50
+Number of Observations Used        50
+
+            Response Profile            
+  Probability modeled is Sex='Female'   
+
+Ordered Value  Sex       Total Frequency
+-------------  --------  ---------------
+            1  Female                 18
+            2  Male                   32
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: Sex
+
+Criterion     Value
+---------  --------
+AIC           9.590
+-2 Log L      3.590
+SC           15.326
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   49.8979         19.9479           6.2571      0.0124
+Weight      -0.1105          0.0600           3.3958      0.0654
+Height      -0.4860          0.3660           1.7628      0.1843
+
+                        Odds Ratio Estimates                         
+
+Effect           Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+---------------  --------------  -----------------  -----------------
+Weight (pounds)           0.895              0.796              1.007
+Height (inches)           0.615              0.300              1.260
+
+
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable            SEX
+Distribution            binomial
+Link Function              logit
+Number of Observations        50
+
+    Analysis of Maximum Likelihood Parameter Estimates    
+
+Parameter      Estimate  Std Error  Chi-Square  Pr > ChiSq
+-------------  --------  ---------  ----------  ----------
+Intercept        0.0000     0.0000      0.0000      1.0000
+WEIGHT           0.0000     0.0000      0.0000      1.0000
+HEIGHT           0.0000     0.0000      0.0000      1.0000
+WEIGHT*HEIGHT    0.0000     0.0000      0.0000      1.0000

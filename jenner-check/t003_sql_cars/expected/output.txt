@@ -1,0 +1,68 @@
+Manufacturer      Model name  Region of origin  City miles per gallon  Highway miles per gallon
+------------  --------------  ----------------  ---------------------  ------------------------
+       Acura             MDX              Asia                     17                        23
+       Acura  RSX Type S 2dr              Asia                     24                        31
+       Acura         TSX 4dr              Asia                     22                        29
+       Acura          TL 4dr              Asia                     20                        28
+         BMW       325Ci 2dr            Europe                     20                        29
+         BMW         X5 4.4i            Europe                     16                        22
+   Chevrolet    Cavalier 4dr               USA                     26                        37
+        Ford    Focus LX 4dr               USA                     27                        36
+       Honda   Accord LX 4dr              Asia                     26                        34
+       Honda    Civic DX 4dr              Asia                     32                        38
+      Toyota    Camry LE 4dr              Asia                     24                        33
+      Toyota  Corolla CE 4dr              Asia                     32                        40
+Manufacturer      Model name  Region of origin  City miles per gallon  Highway miles per gallon
+------------  --------------  ----------------  ---------------------  ------------------------
+   Chevrolet    Cavalier 4dr               USA                     26                        37
+        Ford    Focus LX 4dr               USA                     27                        36
+       Honda   Accord LX 4dr              Asia                     26                        34
+       Honda    Civic DX 4dr              Asia                     32                        38
+      Toyota  Corolla CE 4dr              Asia                     32                        40
+Manufacturer      Model name  Region of origin  City miles per gallon  Highway miles per gallon
+------------  --------------  ----------------  ---------------------  ------------------------
+      Toyota  Corolla CE 4dr              Asia                     32                        40
+       Honda   Accord LX 4dr              Asia                     26                        34
+       Honda    Civic DX 4dr              Asia                     32                        38
+        Ford    Focus LX 4dr               USA                     27                        36
+   Chevrolet    Cavalier 4dr               USA                     26                        37
+           MeanMPG  NMake  NCylinders
+------------------  -----  ----------
+23.833333333333332     12          12
+Region of origin  Count  AvgMPG
+----------------  -----  ------
+             USA      2    26.5
+            Asia      8  24.625
+Region of origin  City miles per gallon  Highway miles per gallon            MPGCombo
+----------------  ---------------------  ------------------------  ------------------
+            Asia                     24                        31  26.799999999999997
+            Asia                     26                        34  29.200000000000003
+            Asia                     32                        38                34.4
+            Asia                     24                        33                27.6
+            Asia                     32                        40                35.2
+Region of origin  Manufacturer      Model name  ModelType  mpgCityLevel  City miles per gallon
+----------------  ------------  --------------  ---------  ------------  ---------------------
+            Asia         Acura  RSX Type S 2dr        Not             3                     24
+            Asia         Acura         TSX 4dr        4dr             3                     22
+             USA     Chevrolet    Cavalier 4dr        4dr             4                     26
+             USA          Ford    Focus LX 4dr        4dr             4                     27
+            Asia         Honda   Accord LX 4dr        4dr             4                     26
+            Asia         Honda    Civic DX 4dr        4dr             4                     32
+            Asia        Toyota    Camry LE 4dr        4dr             3                     24
+            Asia        Toyota  Corolla CE 4dr        4dr             4                     32
+
+  Obs  ORIGIN       MAKE           MODEL  MPGCOMBO  MPGRATIO
+-----  ------  ---------  --------------  --------  --------
+    1  Asia    Acura      MDX                 19.4    135.3%
+    2  Asia    Acura      RSX Type S 2dr      26.8    129.2%
+    3  Asia    Acura      TSX 4dr             24.8    131.8%
+    4  Asia    Acura      TL 4dr              23.2    140.0%
+    5  Europe  BMW        325Ci 2dr           23.6    145.0%
+    6  Europe  BMW        X5 4.4i             18.4    137.5%
+    7  USA     Chevrolet  Cavalier 4dr        30.4    142.3%
+    8  USA     Ford       Focus LX 4dr        30.6    133.3%
+    9  Asia    Honda      Accord LX 4dr       29.2    130.8%
+   10  Asia    Honda      Civic DX 4dr        34.4    118.8%
+
+... 2 more observations (showing 10 of 12)
+

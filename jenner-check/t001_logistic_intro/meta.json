@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_logistic_intro",
+  "source_file": "logistic-regression/Logistic Intro.sas",
+  "source_blob_sha": "eded8b454e2748f87f6f2308da60145f2025e361",
+  "source_commit": "4f946115ec0c4469b209aafc98ee850ab8e946a9",
+  "tier": "real_data",
+  "notes": "Intro to logistic regression: GLM as linear probability model, PROC LOGISTIC and PROC GENMOD on sashelp.heart. All data from sashelp \u2014 no external dependencies. Trim ODS selects added to reduce output noise."
+}

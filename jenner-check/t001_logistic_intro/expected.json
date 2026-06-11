@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-11T22:59:00Z",
+  "_captured_run_id": "r_019eb8e95dfa7d32b4c0b99dc6246ff2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC GLM",
+    "NOTE: PROC FREQ statement used",
+    "NOTE: PROC LOGISTIC",
+    "NOTE: PROC GENMOD"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

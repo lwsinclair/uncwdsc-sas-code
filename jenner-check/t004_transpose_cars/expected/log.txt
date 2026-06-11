@@ -1,0 +1,27 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: ODS Graphics is OFF.
+NOTE: PROC TRANSPOSE data=sashelp.cars
+
+NOTE: Created 2 rows.
+NOTE: Output written to /tmp/work/work/edbc2a28-bd30-4ad4-8dba-3f2e8a3c5b57/try1.avro.
+NOTE: PROC SORT data=sashelp.cars
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 12 rows from sashelp.cars.
+NOTE: Wrote sorted (12 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=sorted
+
+NOTE: Created 24 rows.
+NOTE: Output written to /tmp/work/work/edbc2a28-bd30-4ad4-8dba-3f2e8a3c5b57/try3.avro.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC TRANSPOSE data=sorted
+
+NOTE: Created 24 rows.
+NOTE: Output written to /tmp/work/work/edbc2a28-bd30-4ad4-8dba-3f2e8a3c5b57/transposed.avro.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

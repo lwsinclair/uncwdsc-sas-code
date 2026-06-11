@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_transpose_cars",
+  "source_file": "sas-basics/Transpose Examples.sas",
+  "source_blob_sha": "6579145bb83653c0765821c8e059b89d92cc7ae1",
+  "source_commit": "4f946115ec0c4469b209aafc98ee850ab8e946a9",
+  "tier": "real_data",
+  "notes": "PROC TRANSPOSE wide-to-long on sashelp.cars MPG columns: sorted by make/model/drivetrain/origin, transposed with prefix=Car and with RENAME to MPG/type/category. Followed by PROC MEANS grouped by origin and category. All sashelp \u2014 no external dependencies. SGPLOT removed (graphics off)."
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-11T23:04:00Z",
+  "_captured_run_id": "r_019eb8ed43cc7502aadb02cca54cb7ca",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC TRANSPOSE",
+    "NOTE: PROC SORT",
+    "NOTE: PROC MEANS"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

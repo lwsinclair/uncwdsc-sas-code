@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_log_reg_models",
+  "source_file": "logistic-regression/log-reg-models.sas",
+  "source_blob_sha": "352718d4f6d2bdb47cfa07bec9af87e786278807",
+  "source_commit": "4f946115ec0c4469b209aafc98ee850ab8e946a9",
+  "tier": "real_data",
+  "notes": "Binary and ordinal logistic regression: sashelp.cars (Car vs Truck, $type format, categorical origin), sashelp.heart (bp_status, chol_status with reorder format). Multi-category logistic with glogit removed (not present in source fragment tested). ODS selects added for cleaner output."
+}

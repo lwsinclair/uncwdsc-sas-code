@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_sql_homework_cdc",
+  "source_file": "assignments/sql-homework.sas",
+  "source_blob_sha": "384d74182ba41cb30c0f4c4e1a532de1c04bf798",
+  "source_commit": "4f946115ec0c4469b209aafc98ee850ab8e946a9",
+  "tier": "real_data",
+  "notes": "DSC 512 SQL homework: dietary PROC SQL queries on CDC data. External libname cdc.* replaced with inline mock data (20 IFF records, 10 lab/exam/survey records). Queries: avg/median sodium+fat+cholesterol per meal; serum lipids by BMI category; fast food meal counts by gender. CASE(bmi) rewritten as CASE...WHEN searched expression; CREATE VIEW replaced with CREATE TABLE; final join qualified with aliases."
+}

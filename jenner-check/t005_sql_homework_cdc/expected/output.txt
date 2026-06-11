@@ -1,0 +1,15 @@
+       Mean Sodium  Median Sodium     Mean Total Fat  Median Total Fat     Mean Cholestrol  Median Cholestrol
+------------------  -------------  -----------------  ----------------  ------------------  -----------------
+            2280.0         2300.0              32.28              33.1               215.0              215.0
+2133.3333333333335         2100.0  30.11111111111111              30.0  207.22222222222223              195.0
+       BMI  Serum LDL  Serum HDL  Glucose
+----------  ---------  ---------  -------
+    Normal     108.25      52.75     90.5
+Overweight      127.5      42.75   101.75
+     Obese      150.0       35.5    117.5
+
+  Obs    TSEX  TOTALMEALS  MCDTOTAL  BGKTOTAL  KFCTOTAL
+-----  ------  ----------  --------  --------  --------
+    1  Female           9         3         4         2
+    2  Male            10         4         4         2
+

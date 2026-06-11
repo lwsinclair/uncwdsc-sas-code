@@ -1,0 +1,168 @@
+                                     
+---------------------------  --------
+Number of Observations Read        12
+Number of Observations Used        12
+
+            Response Profile            
+   Probability modeled is Type='SUV'    
+
+Ordered Value  Type      Total Frequency
+-------------  --------  ---------------
+            1  SUV                     2
+            2  Sedan                  10
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: Type Vehicle type
+
+Criterion     Value
+---------  --------
+AIC           8.346
+-2 Log L      2.346
+SC            9.800
+
+            Analysis of Maximum Likelihood Estimates             
+
+Parameter   Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------  --------  --------------  ---------------  ----------
+Intercept   -10.9591          6.3727           2.9573      0.0855
+Weight        0.0038          0.0053           0.5126      0.4740
+EngineSize   -1.4080          5.0464           0.0778      0.7802
+
+                           Odds Ratio Estimates                           
+
+Effect                Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------------------  --------------  -----------------  -----------------
+Weight in pounds               1.004              0.993              1.014
+Engine size (liters)           0.245              0.000           4831.263
+
+                                     
+---------------------------  --------
+Number of Observations Read        12
+Number of Observations Used        12
+
+            Response Profile            
+   Probability modeled is Type='SUV'    
+
+Ordered Value  Type      Total Frequency
+-------------  --------  ---------------
+            1  SUV                     2
+            2  Sedan                  10
+
+          Class Level Information          
+
+Class               Levels  Values         
+----------------  --------  ---------------
+Region of origin         3  Asia Europe USA
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: Type Vehicle type
+
+Criterion     Value
+---------  --------
+AIC          13.569
+-2 Log L      3.569
+SC           15.993
+
+            Analysis of Maximum Likelihood Estimates             
+
+Parameter   Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------  --------  --------------  ---------------  ----------
+Intercept    -7.8311          5.0064           2.4467      0.1178
+Origin       -1.7305          2.6661           0.4213      0.5163
+Origin       -1.2450          3.2259           0.1489      0.6996
+Weight        0.0036          0.0055           0.4285      0.5127
+EngineSize   -1.5285          5.3089           0.0829      0.7734
+
+                           Odds Ratio Estimates                           
+
+Effect                Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------------------  --------------  -----------------  -----------------
+Region of origin               0.177              0.001             32.948
+Region of origin               0.288              0.001            160.412
+Weight in pounds               1.004              0.993              1.014
+Engine size (liters)           0.217              0.000           7163.778
+
+                                     
+---------------------------  --------
+Number of Observations Read        50
+Number of Observations Used        50
+
+            Response Profile             
+ Probability modeled is BP_Status='High' 
+
+Ordered Value  BP_Status  Total Frequency
+-------------  ---------  ---------------
+            1  High                    20
+            2  Normal                  30
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: BP_Status Blood pressure status
+
+Criterion     Value
+---------  --------
+AIC          35.924
+-2 Log L     29.924
+SC           41.660
+
+            Analysis of Maximum Likelihood Estimates             
+
+Parameter   Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------  --------  --------------  ---------------  ----------
+Intercept   -32.9328          9.6877          11.5563      0.0007
+AgeAtStart    0.3457          0.0967          12.7819      0.0003
+Weight        0.0912          0.0341           7.1456      0.0075
+
+                          Odds Ratio Estimates                          
+
+Effect              Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+------------------  --------------  -----------------  -----------------
+Age at study start           1.413              1.169              1.708
+Weight (pounds)              1.095              1.025              1.171
+
+                                     
+---------------------------  --------
+Number of Observations Read        50
+Number of Observations Used        50
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: Chol_Status Cholesterol status
+
+Criterion     Value
+---------  --------
+AIC         102.205
+-2 Log L     94.205
+SC          109.853
+
+              Analysis of Maximum Likelihood Estimates              
+
+Parameter      Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-------------  --------  --------------  ---------------  ----------
+AgeAtStart      -0.0097          0.0421           0.0531      0.8177
+Weight           0.0332          0.0125           7.0166      0.0081
+Intercept_0/1    3.5512          2.1716           2.6740      0.1020
+Intercept_1/2    0.9176          0.1857          24.4190      <.0001
+

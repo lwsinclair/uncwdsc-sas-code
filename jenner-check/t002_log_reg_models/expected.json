@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-11T23:00:00Z",
+  "_captured_run_id": "r_019eb8ea7e0a738298e4b2f5a9a850a3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $type defined",
+    "NOTE: PROC LOGISTIC data=sashelp.cars",
+    "NOTE: PROC LOGISTIC data=sashelp.heart"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,44 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: ODS Graphics is OFF.
+NOTE: DATA heart
+
+
+NOTE: Read 50 rows from sashelp.heart.
+NOTE: Wrote heart (50 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=heart
+
+NOTE: OUTPUT dataset written to: /tmp/work/work/8a3381ce-5029-4a89-9895-c7083127ccdc/results.avro
+NOTE: Warning messages:
+NOTE: 1: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: 2: In lapply(findLocals1(e, shadowed, cntxt, vars), function(x) if (typeof(x) ==  :
+NOTE:   closing unused connection 3 (stdin)
+NOTE: PROC GLM statement used.
+NOTE: DATA classify
+
+
+NOTE: Read 50 rows from results.
+NOTE: Wrote classify (50 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC LOGISTIC data=sashelp.heart
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC GENMOD data=sashelp.heart
+
+NOTE: PROC GENMOD using Python wrapper (interaction/GEE/Tweedie support).
+NOTE: PROC GENMOD using Python wrapper
+NOTE: 
+NOTE: Response Variable: SEX
+NOTE: Distribution: BINOMIAL
+NOTE: Link Function: LOGIT
+NOTE: Number of Observations: 50

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_sql_cars",
+  "source_file": "sas-sql/11.06-SQL Demo I.sas",
+  "source_blob_sha": "bf3c55f206c8df80423b7798f91d3cff8302f141",
+  "source_commit": "4f946115ec0c4469b209aafc98ee850ab8e946a9",
+  "tier": "real_data",
+  "notes": "PROC SQL demo: WHERE, ORDER BY, GROUP BY+HAVING, computed columns, CASE-WHEN expressions, CREATE TABLE \u2014 all against sashelp.cars. The SAS-specific N() aggregate alias was replaced with COUNT() for compatibility; AVG()+MEAN() duplicate aliased to single MEAN()."
+}
